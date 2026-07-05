@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Leia nosso artigo completo sobre Desenvolvimento Front-End Responsivo e aprenda a criar sites que se adaptam a qualquer tela.">
+    <title>DevBlog | Artigo: Desenvolvimento Responsivo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Menu de Navegação Funcional -->
+    <header>
+        <div class="logo">Dev<span>Blog</span></div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">☰</button>
+        <nav id="navMenu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="post.html" class="active">Artigos</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Estrutura do Artigo -->
+        <article style="background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); line-height: 1.8;">
+            
+            <!-- Cabeçalho do Post -->
+            <header style="background: none; color: #333; padding: 0; display: block; margin-bottom: 20px;">
+                <span style="color: #00adb5; font-weight: bold; text-transform: uppercase; font-size: 14px;">Tecnologia</span>
+                <h1 style="font-size: 32px; color: #1a1a2e; margin: 10px 0; line-height: 1.3;">
+                    Guia Prático: Por que a Responsividade é Obrigatória no Front-End?
+                </h1>
+                <p style="color: #777; font-size: 14px;">
+                    Publicado em <time datetime="2026-07-05">5 de Julho de 2026</time> por <strong>Wesley Ramos</strong>
+                </p>
+            </header>
+
+            <!-- Imagem de Destaque do Artigo -->
+            <div style="width: 100%; max-height: 400px; background-color: #e0e0e0; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #666; margin-bottom: 25px; font-weight: bold; overflow: hidden; border: 1px solid #ddd;">
+                <img src="img/chatgpt image 5 de jul. de 2026, 14_08_16.png" 
+     alt="Layout responsivo exibido em um notebook, tablet e smartphone lado a lado" 
+     style="width: 100%; height: auto; max-height: 400px; object-fit: cover; border-radius: 6px; margin-bottom: 25px; border: 1px solid #eee;">
+            </div>
+
+            <!-- Corpo do Texto -->
+            <section style="color: #444; font-size: 16px;">
+                <p style="margin-bottom: 15px;">
+                    Hoje em dia, a maior parte do tráfego da internet vem de dispositivos móveis. Se o seu site não se adapta perfeitamente à tela de um smartphone, você está, literalmente, afastando os seus usuários e perdendo relevância nos mecanismos de busca como o Google.
+                </p>
+
+                <h2 style="color: #1a1a2e; margin: 25px 0 10px 0; font-size: 22px;">O que faz um site ser responsivo?</h2>
+                <p style="margin-bottom: 15px;">
+                    A responsividade é alcançada através de três pilares principais do CSS3: layouts fluidos (usando porcentagens ou ferramentas modernas como <strong>Flexbox</strong> e <strong>CSS Grid</strong>), imagens flexíveis que não estouram o tamanho do contêiner, e o uso essencial das <strong>Media Queries</strong>.
+                </p>
+
+                <blockquote style="background: #f4f7f6; border-left: 5px solid #00adb5; padding: 15px; margin: 20px 0; font-style: italic; color: #555; border-radius: 0 4px 4px 0;">
+                    "Desenhar para a web não é criar páginas estáticas, é criar sistemas fluidos que respondem ao contexto do usuário."
+                </blockquote>
+
+                <h2 style="color: #1a1a2e; margin: 25px 0 10px 0; font-size: 22px;">O impacto no SEO</h2>
+                <p style="margin-bottom: 15px;">
+                    O Google utiliza a indexação <em>Mobile-First</em>. Isso significa que o algoritmo avalia primeiro a versão de celular do seu site para decidir o seu ranqueamento. Códigos bem estruturados semanticamente com tags como <code>&lt;article&gt;</code> e <code>&lt;section&gt;</code> ajudam os robôs de busca a ler e entender o valor do seu conteúdo.
+                </p>
+            </section>
+
+            <!-- Rodapé do Artigo (Tags ou Compartilhamento) -->
+            <footer style="background: none; border-top: 1px solid #eee; margin-top: 30px; padding-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                <span style="background: #e1f5fe; color: #0288d1; padding: 5px 10px; border-radius: 4px; font-size: 12px; font-weight: bold;">#HTML5</span>
+                <span style="background: #e8f5e9; color: #388e3c; padding: 5px 10px; border-radius: 4px; font-size: 12px; font-weight: bold;">#CSS3</span>
+                <span style="background: #efebe9; color: #5d4037; padding: 5px 10px; border-radius: 4px; font-size: 12px; font-weight: bold;">#Responsividade</span>
+            </footer>
+
+        </article>
+    </main> 
+
+    
+    <footer>
+        <p>&copy; 2026 DevBlog - Criado por Wesley Ramos. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

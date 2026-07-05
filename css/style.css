@@ -1,0 +1,138 @@
+/* Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header & Menu Responsivo */
+header {
+    background-color: #1a1a2e;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo span {
+    color: #00adb5;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: #00adb5;
+}
+
+.menu-toggle {
+    display: none; /* Escondido no desktop */
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Layout do Blog */
+.featured-post {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.posts-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.post-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* REQUISITO: Responsividade com Media Queries (Telas Maiores) */
+@media (min-width: 768px) {
+    .featured-post {
+        flex-direction: row; /* Imagem do lado do texto no PC */
+    }
+    
+    .featured-post img {
+        width: 50%;
+    }
+    
+    .posts-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 colunas de posts */
+    }
+}
+
+@media (max-width: 767px) {
+    .menu-toggle {
+        display: block; /* Aparece no celular */
+    }
+    
+    nav {
+        display: none; /* Escondido por padrão no celular, JS vai controlar */
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: #1a1a2e;
+    }
+    
+    nav.active {
+        display: block; /* Mostra quando clicar no botão */
+    }
+    
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+    }
+}
+
+/* --- ESTILIZAÇÃO DO FOOTER --- */
+footer {
+    background-color: #1a1a2e; /* Mantém a cor escura elegante do menu */
+    color: #a0aec0;            /* Um tom cinza claro mais suave para o texto */
+    text-align: center;        /* Centraliza o texto horizontalmente */
+    padding: 25px 20px;        /* Espaçamento interno (respiro para o texto) */
+    margin-top: 50px;          /* Margem superior para afastar o rodapé do conteúdo principal */
+    width: 100%;               /* Garante que ele ocupe toda a largura da tela */
+    font-size: 14px;           /* Tamanho de fonte sutil e profissional */
+    border-top: 3px solid #00adb5; /* Uma linha fina com a cor destaque do blog */
+}
+
+footer p {
+    margin: 0;
+    letter-spacing: 0.5px;     /* Melhora o espaçamento entre as letras */
+}
